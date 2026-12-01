@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cronômetro de corda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-phase="idle">
+<main>
+  <p id="phase" aria-live="polite">Pronto</p>
+  <p id="time">00:30</p>
+  <p id="round">Rodada 0 de 10</p>
+
+  <div class="controls">
+    <button id="start">Começar</button>
+    <button id="reset" class="ghost">Zerar</button>
+  </div>
+
+  <div class="settings">
+    <label>Pular (s)<input id="work" type="number" min="5" max="300" value="30"></label>
+    <label>Descansar (s)<input id="rest" type="number" min="0" max="300" value="30"></label>
+    <label>Rodadas<input id="rounds" type="number" min="1" max="50" value="10"></label>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
